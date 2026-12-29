@@ -1,0 +1,13 @@
+{
+  "name": "ammfed",
+  "version": "1.0.0",
+  "title": "Projects",
+  "placement": {
+    "x": "left",
+    "y": "top"
+  },
+  "order": 0,
+  "reads": [
+    "tasks.board"
+  ]
+}
